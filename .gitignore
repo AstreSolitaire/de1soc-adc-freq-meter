@@ -1,0 +1,17 @@
+# Quartus II build artifacts
+db/
+incremental_db/
+hc_output/
+output_files/
+c5_pin_model_dump.txt
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.done
+*.qws
+*.bak
+# ModelSim artifacts
+sim/work/
+sim/transcript
+sim/*.vcd
