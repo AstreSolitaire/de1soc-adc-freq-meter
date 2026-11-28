@@ -1,8 +1,8 @@
 # ============================================================================
-# adc_freq_meter.qsf ¡ª¡ª Quartus ¹¤³ÌÉèÖÃÓë¹Ü½ÅÔ¼Êø
-# Ä¿±êÆ÷¼ş£ºTerasic DE1-SoC£¨Cyclone V 5CSEMA5F31C6£©
-# ¹Ü½ÅÒÀ¾İ£ºDE1-SoC User Manual rev.F
-#   Table 3-5(Ê±ÖÓ) 3-6(SW) 3-7(KEY) 3-8(LEDR) 3-9(HEX)
+# adc_freq_meter.qsf â€”â€” Quartus å·¥ç¨‹è®¾ç½®ä¸ç®¡è„šçº¦æŸ
+# ç›®æ ‡å™¨ä»¶ï¼šTerasic DE1-SoCï¼ˆCyclone V 5CSEMA5F31C6ï¼‰
+# ç®¡è„šä¾æ®ï¼šDE1-SoC User Manual rev.F
+#   Table 3-5(æ—¶é’Ÿ) 3-6(SW) 3-7(KEY) 3-8(LEDR) 3-9(HEX)
 #   Table 3-11(GPIO0/JP1) Table 3-22(LTC2308 ADC)
 # ============================================================================
 set_global_assignment -name FAMILY "Cyclone V"
@@ -23,13 +23,13 @@ set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-ST
 set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
 
 # ---------------------------------------------------------------------------
-# Ê±ÖÓ
+# æ—¶é’Ÿ
 # ---------------------------------------------------------------------------
 set_location_assignment PIN_AF14 -to CLOCK_50
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
 
 # ---------------------------------------------------------------------------
-# °´¼ü£¨°´ÏÂÎªµÍµçÆ½£©Óë²¦Âë¿ª¹Ø
+# æŒ‰é”®ï¼ˆæŒ‰ä¸‹ä¸ºä½ç”µå¹³ï¼‰ä¸æ‹¨ç å¼€å…³
 # ---------------------------------------------------------------------------
 set_location_assignment PIN_AA14 -to KEY[0]
 set_location_assignment PIN_AA15 -to KEY[1]
@@ -65,7 +65,7 @@ set_location_assignment PIN_Y21 -to LEDR[9]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LEDR[*]
 
 # ---------------------------------------------------------------------------
-# Æß¶ÎÊıÂë¹Ü HEX5~HEX0£¨¶ÎÑ¡µÍµçÆ½µãÁÁ£¬{g,f,e,d,c,b,a}£©
+# ä¸ƒæ®µæ•°ç ç®¡ HEX5~HEX0ï¼ˆæ®µé€‰ä½ç”µå¹³ç‚¹äº®ï¼Œ{g,f,e,d,c,b,a}ï¼‰
 # ---------------------------------------------------------------------------
 set_location_assignment PIN_AE26 -to HEX0[0]
 set_location_assignment PIN_AE27 -to HEX0[1]
@@ -122,7 +122,7 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to HEX4[*]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to HEX5[*]
 
 # ---------------------------------------------------------------------------
-# °åÔØ LTC2308 Ä£Êı×ª»»Æ÷£¨Table 3-22£©
+# æ¿è½½ LTC2308 æ¨¡æ•°è½¬æ¢å™¨ï¼ˆTable 3-22ï¼‰
 # ---------------------------------------------------------------------------
 set_location_assignment PIN_AJ4 -to ADC_CS_N
 set_location_assignment PIN_AK3 -to ADC_DOUT
@@ -134,7 +134,7 @@ set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ADC_DIN
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ADC_SCLK
 
 # ---------------------------------------------------------------------------
-# ²âÊÔ·½²¨Êä³ö£ºJP1(GPIO0) µÄ GPIO_0[0]£¨ÓÃ¶Å°îÏß½Óµ½ ADC_IN0£¬²¢¹²µØ£©
+# æµ‹è¯•æ–¹æ³¢è¾“å‡ºï¼šJP1(GPIO0) çš„ GPIO_0[0]ï¼ˆç”¨æœé‚¦çº¿æ¥åˆ° ADC_IN0ï¼Œå¹¶å…±åœ°ï¼‰
 # ---------------------------------------------------------------------------
 set_location_assignment PIN_AC18 -to GPIO_SIG
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GPIO_SIG

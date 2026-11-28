@@ -171,9 +171,12 @@ ADC_CS_N/ADC_SCLK/ADC_SDI/ADC_SDO 对应引脚不同），RTL 代码无需改动
 
 本项目以 [MIT License](LICENSE) 开源——可自由使用、修改、分发，用于课程报告时请注明出处即可。
 
-## 编码说明（重要）
+## 编码说明
 
-`src/*.v`、`constraints/timing.sdc`、`*.qsf` 为 **GBK 编码**（兼容中文 Windows 上的 Quartus II 13.1，
-编辑器内中文注释正常显示）。因此在 GitHub 网页上查看这些文件时中文注释可能显示为乱码——
-**下载后用 Quartus 打开即正常**（VSCode 用户可在设置中将 `files.encoding` 临时设为 `gbk` 查看）。
-`README.md` 与 `docs/` 为 UTF-8，网页显示正常。
+`src/*.v`、`constraints/timing.sdc`、`*.qsf` 均为 **UTF-8（无 BOM）** 编码，实测：
+
+* Quartus II 13.1 编辑器打开：中文注释显示正常；
+* GitHub 网页：显示正常；
+* ModelSim-Altera 10.1d 编译仿真：正常。
+
+注意：请勿用旧版 Windows 记事本等默认 ANSI 编码的查看器打开源文件（会显示乱码），推荐使用 Quartus、VSCode 或 Notepad++。
