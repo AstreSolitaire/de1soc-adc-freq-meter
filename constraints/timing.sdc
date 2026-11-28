@@ -1,15 +1,15 @@
 # ============================================================================
-# timing.sdc â€”â€” æ—¶åºçº¦æŸï¼ˆadc_freq_meterï¼ŒDE1-SoCï¼‰
+# timing.sdc ¡ª¡ª Ê±ĞòÔ¼Êø£¨adc_freq_meter£¬DE1-SoC£©
 # ============================================================================
 create_clock -name clk50 -period 20.000 [get_ports CLOCK_50]
 derive_clock_uncertainty
 
-# å¼‚æ­¥è¾“å…¥ï¼šæŒ‰é”® / æ‹¨ç å¼€å…³ / ADC ä¸²è¡Œè¾“å‡º
+# Òì²½ÊäÈë£º°´¼ü / ²¦Âë¿ª¹Ø / ADC ´®ĞĞÊä³ö
 set_false_path -from [get_ports {KEY[*]}]
 set_false_path -from [get_ports {SW[*]}]
 set_false_path -from [get_ports ADC_DOUT]
 
-# è¾“å‡ºå¼•è„šç›¸å¯¹å†…éƒ¨æ—¶é’Ÿçš„è·¯å¾„ä¸å‚ä¸é™æ€æ—¶åºåˆ†æ
+# Êä³öÒı½ÅÏà¶ÔÄÚ²¿Ê±ÖÓµÄÂ·¾¶²»²ÎÓë¾²Ì¬Ê±Ğò·ÖÎö
 set_false_path -to [get_ports {HEX0[*] HEX1[*] HEX2[*] HEX3[*] HEX4[*] HEX5[*]}]
 set_false_path -to [get_ports {LEDR[*]}]
 set_false_path -to [get_ports {ADC_CS_N ADC_SCLK ADC_DIN GPIO_SIG}]
