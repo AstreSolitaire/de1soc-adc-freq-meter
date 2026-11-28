@@ -1,5 +1,7 @@
 # 模数转换控制及鉴频（周期测频法）—— DE1-SoC Quartus 工程
 
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 ![整板接线标注](docs/board_marked.png)
 
 > 上板实测：数码管显示频率与理论值吻合（12500/6250/3125/1563/1042 Hz，相对误差 ≤0.05%）。
@@ -164,3 +166,7 @@ LEDR[5:3]=帧中通道号（正常 000）。
 
 改 `.qsf` 的 `DEVICE` 与全部管脚（按 DE10-Standard 手册：ADC 四线为
 ADC_CS_N/ADC_SCLK/ADC_SDI/ADC_SDO 对应引脚不同），RTL 代码无需改动。
+
+## 许可证 License
+
+本项目以 [MIT License](LICENSE) 开源——可自由使用、修改、分发，用于课程报告时请注明出处即可。
